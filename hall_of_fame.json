@@ -1,0 +1,23 @@
+{
+  "_comment": "Hall of Fame de World Destroyer — La Hermandad. Solo aparecen quienes dieron consentimiento explícito.",
+  "_format_version": "1.0",
+  "_last_updated": "2026-01-01",
+  "donors": [
+    {
+      "displayName": "Tu Nombre Aquí",
+      "rank": "General",
+      "title": "El Primero en Creer — Fundador de la Hermandad",
+      "amount": 50.00,
+      "joinDate": "2026-01",
+      "isAnonymous": false
+    },
+    {
+      "displayName": "Comandante Anónimo",
+      "rank": "Commander",
+      "title": "Guardián del Pantano Reptiliano",
+      "amount": 15.00,
+      "joinDate": "2026-01",
+      "isAnonymous": true
+    }
+  ]
+}
