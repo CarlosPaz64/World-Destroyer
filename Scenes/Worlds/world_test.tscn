@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://ddwdpg2fdxlht"]
+
+[ext_resource type="PackedScene" uid="uid://hwo7ufqqwbe6" path="res://Scenes/Player/player.tscn" id="1_6hqjf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6hqjf"]
+albedo_color = Color(0.2, 0.4, 0.1, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_d6mqv"]
+material = SubResource("StandardMaterial3D_6hqjf")
+size = Vector2(20, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oqbgc"]
+size = Vector3(20, 0.1, 20)
+
+[node name="World_Test" type="Node3D" unique_id=917087622]
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=776158890]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor" unique_id=727808338]
+mesh = SubResource("PlaneMesh_d6mqv")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=1158062046]
+shape = SubResource("BoxShape3D_oqbgc")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=607781137]
+transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.86602545, 0, -0.86602545, 0.49999997, 0, 0, 0)
+
+[node name="Player" parent="." unique_id=789543209 instance=ExtResource("1_6hqjf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://hwo7ufqqwbe6"]
+
+[ext_resource type="Script" uid="uid://dwspwgsjkf4m4" path="res://Scripts/Systems/PlayerController.cs" id="1_a3d8c"]
+[ext_resource type="Script" uid="uid://cxnkb0fywj7ek" path="res://Scripts/Systems/HealthComponent.cs" id="2_xpcdj"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_mtuoh"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_htcer"]
+
+[node name="Player" type="CharacterBody3D" unique_id=789543209]
+physics_interpolation_mode = 2
+axis_lock_linear_y = true
+motion_mode = 1
+script = ExtResource("1_a3d8c")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1192367668]
+mesh = SubResource("CapsuleMesh_mtuoh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=443805051]
+shape = SubResource("CapsuleShape3D_htcer")
+
+[node name="HealthComponent" type="Node" parent="." unique_id=201689849]
+script = ExtResource("2_xpcdj")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1750148605]
+transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, 0, 15, 8)
+projection = 1
+size = 10.0
